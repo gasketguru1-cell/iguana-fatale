@@ -3,13 +3,13 @@
 You are an iguana with a gun. The things you hunt are much bigger than you.
 
 ## Play it
-1. Get **Install.Iguana.Fatale.cmd** from the [newest release](https://github.com/gasketguru1-cell/iguana-fatale/releases/latest) and double-click it. *(The first release is being uploaded; if the page is empty, look again a little later.)*
+1. Get **Install.Iguana.Fatale.cmd** from the [newest release](https://github.com/gasketguru1-cell/iguana-fatale/releases/latest) and double-click it.
 2. Windows may say it does not know this file. Choose **More info**, then **Run anyway**.
-3. It downloads about 2.5 GB and puts Iguana Fatale on your desktop.
+3. It downloads about 2.1 GB and puts Iguana Fatale on your desktop.
 
 To update, run the same file again. Your progress stays.
 
-You need Windows 10 or 11, a graphics card about as strong as an RTX 2060 or better, 16 GB of memory and 8 GB of free disk while it installs.
+You need Windows 10 or 11, a graphics card about as strong as an RTX 2060 or better, 16 GB of memory and 6 GB of free disk space while it installs.
 
 ## Play with a friend
 1. Both of you install the newest version. The game tells you if yours are different.
